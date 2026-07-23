@@ -2,9 +2,9 @@
 
 > The conversion rate optimization stack, tools and learning, in one place.
 
-I run experimentation and CRO work for a living, and I got tired of bookmarking the same handful of tools over and over because nothing else out there stayed current. Most of the existing lists are just a vendor's own comparison page dressed up as a resource, or a list nobody has touched since half the links went stale after an acquisition.
+Most CRO lists are a vendor's own comparison page dressed up as a resource, or something nobody has touched since half the links went stale after an acquisition. I run experimentation for a living, so I kept my own.
 
-So this is the list I actually keep for myself. Full-stack experimentation platforms, heatmaps and session replay, landing page and personalization tools, the self-hosted and open source options for when you don't want a vendor holding your test data, and the papers, books and communities that actually taught me something about running a test properly. Something only makes the cut if I'd genuinely reach for it or point a teammate to it.
+Full-stack experimentation platforms, heatmaps and session replay, landing page and personalization tools, the self-hosted and open source options for when you don't want a vendor holding your test data, and the papers, books and communities that actually taught me something about running a test properly. Something only makes the cut if I'd genuinely reach for it or point a teammate to it.
 
 🌿 means it's newer and still under 500 stars. Often worth a try, just less proven than the ones that have been around a while.
 
