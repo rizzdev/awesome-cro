@@ -189,6 +189,7 @@ Full-stack experimentation platforms, heatmaps and session replay, landing page 
 - **[Mobbin](https://mobbin.com)** · Searchable library of real app and web UI screens for conversion-pattern reference
 - **[PageFlows](https://pageflows.com)** 🌿 · Library of recorded user flows through real products for UX and conversion research
 - **[Landingfolio](https://www.landingfolio.com)** 🌿 · Curated, searchable gallery of landing page designs and components
+- **[Shopify CRO, AOV & Retention Checklist](https://github.com/100xretention/shopify-cro-checklist)** 🌿 · Open checklist for auditing a Shopify store's measurement, speed, product pages, cart, checkout, AOV and retention before building a test backlog
 
 <a id="statistics-papers-books"></a>
 ## 📈 Statistics, Papers & Books
@@ -212,4 +213,4 @@ Full-stack experimentation platforms, heatmaps and session replay, landing page 
 
 ---
 
-*Last audited 2026-07-22 · 121 items · [Submit an entry](contributing.md)*
+*Last audited 2026-07-22 · 122 items · [Submit an entry](contributing.md)*
